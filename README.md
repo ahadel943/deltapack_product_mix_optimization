@@ -166,3 +166,33 @@ The mathematical formulation is based on the following assumptions:
 - Production costs and operating expenses beyond the contribution margins are not separately modeled.
 
 These assumptions define the scope of the initial model and should be considered when interpreting its results.
+
+## **Optimal Production Plan**
+### **1. Optimization Results**
+The mathematical model was implemented and solved using Python and the scipy.optimize.milp optimization function.
+
+The baseline optimization run produced the following optimal monthly production plan:
+
+| Product | Optimal Production Quantity |
+| ------- | --------------------------- |
+| Food Containers | 80,000 pieces |
+| Bottle Caps | 150,000 pieces |
+| Storage Boxes | 15,200 pieces | 
+
+### **2. Maximum Contribution Margin**
+The optimal production plan achieves a maximum monthly contribution margin of:
+
+$$\boxed{Z = 676,800\text{ EGP}}$$
+
+This represents the highest achievable contribution margin under the modeled resource availability and market demand limitations.
+
+### **3. Production Plan Interpretation**
+The optimization results indicate that:
+- **Food Containers**: Production reaches the maximum market demand of **80,000 pieces**.
+- **Bottle Caps**: Production reaches the maximum market demand of **150,000 pieces**.
+- **Storage Boxes**: Production is limited to 15,200 pieces, below the maximum market demand of **25,000 pieces**.
+
+The model fully satisfies the market demand for Food Containers and Bottle Caps. However, it cannot satisfy the entire demand for Storage Boxes because of the limited availability of production resources.
+
+This production plan represents the optimal allocation of available resources among the three products, achieving the maximum possible monthly contribution margin within the defined model.
+
