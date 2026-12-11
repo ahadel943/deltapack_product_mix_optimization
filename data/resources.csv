@@ -1,0 +1,4 @@
+resource,unit,available_capacity
+Raw Material,kg,12000
+Labor,hours,3200
+Machines,hours,1800
