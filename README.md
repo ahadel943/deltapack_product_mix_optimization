@@ -137,6 +137,7 @@ The complete optimization model can be summarized as follows:
 $$\text{Maximize } Z = 4.5X_1 + 1.2X_2 + 9X_3$$
 
 **Subject to:**
+
 $$0.08X_1 + 0.012X_2 + 0.25X_3 \leq 12000$$
 
 $$0.02X_1 + 0.006X_2 + 0.04X_3 \leq 3200$$
