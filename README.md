@@ -113,12 +113,14 @@ $$0.012X_1 + 0.003X_2 + 0.025X_3 \leq 1800$$
 Production quantities cannot exceed the maximum market demand for each product.
 
 **Food Containers:**
+
 $$X_1 \leq 80000$$
 
 **Bottle Caps:**
 $$X_2 \leq 150000$$
 
 **Storage Boxes:**
+
 $$X_3 \leq 25000$$
 
 ### **5.5 Non-Negativity and Integrality Constraints**
