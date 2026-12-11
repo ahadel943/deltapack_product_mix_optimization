@@ -196,3 +196,38 @@ The model fully satisfies the market demand for Food Containers and Bottle Caps.
 
 This production plan represents the optimal allocation of available resources among the three products, achieving the maximum possible monthly contribution margin within the defined model.
 
+## **Resource Utilization Analysis**
+### **1. Resource Consumption**
+After obtaining the optimal production plan, resource utilization was evaluated to determine how efficiently the available production capacity is being used.
+
+The following table summarizes resource consumption under the baseline optimal solution:
+
+| Resource | Used Capacity | Available Capacity | Remaining Capacity | Utilization |
+| -------- | ------------- | ------------------ | ------------------ | ----------- |
+| Raw Material | 12,000 kg | 12,000 kg | 0 kg | 100% |
+| Direct Labor | 3,108 hours | 3,200 hours | 92 hours | 97.12% |
+| Machine Operating Hours | 1,790 hours | 1,800 hours | 10 hours | 99.44% |
+
+### **2. Binding and Non-Binding Constraints**
+Resource utilization helps identify which constraints are active at the optimal solution.
+- **Raw Material – Binding Constraint**: The factory uses its entire available raw material inventory. No additional raw material capacity remains unused.
+- **Direct Labor – Non-Binding Constraint**: The factory uses **97.12%** of its available labor capacity, leaving **92 hours unused**.
+- **Machine Capacity – Non-Binding Constraint**: Machine utilization reaches **99.44%**, leaving only **10 operating hours unused**.
+
+### **3. Business Interpretation**
+**The results reveal that raw material availability is the active limiting resource in the baseline production plan.**
+
+**Although machine capacity is not technically binding, its utilization is very close to 100%, indicating that it has very limited remaining capacity.**
+
+**Direct labor also operates at a high utilization level, but it has more remaining capacity than machine hours.**
+
+**These findings suggest that:**
+- Raw material availability directly limits the current production plan.
+- Machine capacity is operating close to its maximum and may become a bottleneck if production capacity increases.
+- Additional labor capacity alone may not improve production output while other resource constraints remain restrictive.
+- It is important to note that binding and non-binding status applies to the current optimal solution. A resource that is not binding under the baseline scenario may become binding when resource availability or other model parameters change.
+
+### **4. Key Finding**
+**Raw material is the primary bottleneck in the baseline scenario, while machine capacity is operating close to its limit.**
+
+Therefore, any decision to increase production should consider the availability of both raw materials and machine operating hours rather than evaluating each resource independently.
