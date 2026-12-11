@@ -302,3 +302,50 @@ A consolidated Excel workbook is available in the project's scenarios directory.
 The workbook contains a summary of the results from all four scenario solvers, allowing the production plans, resource utilization figures, and contribution margins to be reviewed and compared in one place.
 
 This workbook serves as a supporting reference for the scenario analysis presented in this section.
+
+## **Business Findings**
+Based on the baseline optimization results, resource utilization analysis, and scenario comparisons, several important business findings can be identified.
+
+### **1. Raw Material Is the Primary Production Bottleneck**
+Raw material is fully utilized in the baseline optimal solution, making it the primary limiting resource under the current operating conditions.
+
+The scenario analysis confirms its importance:
+- Increasing raw material availability by 10% improves the contribution margin.
+- Reducing raw material availability by 10% leads to a significant decline in contribution margin.
+
+This indicates that production performance is highly sensitive to changes in raw material availability.
+
+### **2. Machine Capacity Can Become the Next Bottleneck**
+Although machine capacity is not binding in the baseline solution, its utilization is already close to 100%.
+
+When raw material availability increases, machine capacity becomes fully utilized and limits further production expansion.
+
+This demonstrates that increasing the availability of one resource may shift the production bottleneck to another resource.
+
+### **3. Additional Labor Capacity Does Not Improve the Current Solution**
+Increasing labor availability by 10% does not change the optimal production quantities or contribution margin.
+
+Under the tested conditions, labor is not the primary limiting factor. Additional labor capacity alone is therefore unlikely to improve production output.
+
+### **4. Production Prioritizes Products at Maximum Market Demand**
+Food Containers and Bottle Caps consistently reach their maximum market demand across all tested scenarios.
+
+Storage Boxes absorb the changes in production capacity, increasing or decreasing in quantity depending on resource availability.
+
+This suggests that Storage Boxes represent the most flexible product in the current optimal production mix, while the other two products remain at their demand limits.
+
+### **5. Resource Constraints Are Interdependent**
+The scenario results demonstrate that production resources should not be evaluated independently.
+
+Increasing raw material availability creates an opportunity to expand production, but machine capacity then becomes the limiting factor.
+
+Similarly, increasing machine or labor capacity independently produces no improvement while raw material remains fully utilized.
+
+Therefore, decisions about expanding production capacity should consider the combined availability of all critical resources.
+
+### **6 Contribution Margin Is Not Equivalent to Net Profit**
+The model maximizes total contribution margin rather than net profit.
+
+It does not separately account for additional raw material purchasing costs, labor expansion or overtime costs, machine expansion costs, or other operating and fixed expenses.
+
+Consequently, the optimization results identify the best production mix under the modeled contribution margins and resource constraints, but they do not establish whether a proposed capacity expansion would be financially profitable after considering its associated costs.
