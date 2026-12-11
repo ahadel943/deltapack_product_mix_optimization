@@ -408,3 +408,99 @@ The main recommendation is to prioritize raw material availability while monitor
 Management should avoid expanding labor or machine capacity independently without evaluating the resulting production benefits and associated costs.
 
 The optimization model should be used as a decision-support tool to compare production alternatives and assess the operational impact of changing resource availability.
+
+## **Model Assumptions & Limitations**
+
+### **1. Model Assumptions**
+
+The optimization model is developed based on the following assumptions:
+
+1. **Single Production Facility:** The factory operates from one production facility.
+
+2. **Single Planning Period:** The model covers one monthly production planning period.
+
+3. **Shared Raw Material:** All three products use the same type of plastic raw material.
+
+4. **Constant Resource Consumption:** Raw material, labor, and machine hours required per unit remain constant regardless of production volume.
+
+5. **Fixed Contribution Margins:** The contribution margin per unit remains constant throughout the planning period.
+
+6. **Shared Resource Capacities:** Labor and machine operating hours are treated as aggregate resources available to all products.
+
+7. **Maximum Demand Limits:** Market demand represents the maximum quantity of each product that can be sold during the planning period.
+
+8. **Integer Production Quantities:** Products must be manufactured in whole pieces, so all decision variables are non-negative integers.
+
+9. **Deterministic Parameters:** Resource availability, demand limits, and contribution margins are assumed to be known and fixed during the planning period.
+
+#### **2. Model Limitations**
+
+Despite providing a useful production planning solution, the current model has several limitations:
+
+#### **A. Simplified Production Environment**
+
+The model considers one factory, three products, and a single monthly planning period.
+
+It does not account for multiple production facilities, production lines, or interactions between different planning periods.
+
+#### **B. No Inventory Management**
+
+The model assumes that production quantities cannot exceed market demand.
+
+It does not distinguish between production, sales, and ending inventory, or account for inventory holding costs and backorders.
+
+#### **C. Aggregate Resource Capacities**
+
+Labor and machine capacities are modeled as shared aggregate resources.
+
+The model does not consider individual machine types, product-to-machine compatibility, worker skills, or detailed production assignments.
+
+#### **D. Fixed Contribution Margins**
+
+Contribution margins are treated as constant values.
+
+The model does not account for changes in selling prices, volume-based discounts, fluctuating variable costs, or other market conditions.
+
+#### **E. No Detailed Cost Optimization**
+
+The objective function maximizes contribution margin rather than net profit.
+
+Additional procurement, overtime, machine expansion, maintenance, and other operating costs are not separately included in the model.
+
+#### **F. No Uncertainty Modeling**
+
+All input parameters are assumed to be deterministic.
+
+The model does not account for uncertainty in customer demand, raw material availability, production efficiency, or market prices.
+
+#### **G. No Production Scheduling**
+
+The model determines monthly production quantities but does not determine the sequence or timing of production activities.
+
+It does not include setup times, machine scheduling, production lead times, or delivery deadlines.
+
+### **3. Potential Future Improvements**
+
+The current model provides a foundation for more advanced production planning capabilities.
+
+Possible future extensions include:
+
+1. **Multi-Period Optimization:** Extend the model to cover multiple months and incorporate inventory and production planning decisions over time.
+
+2. **Inventory Management:** Introduce separate production and sales variables, inventory balance constraints, and inventory holding costs.
+
+3. **Machine-Level Capacity Planning:** Model individual machines, production lines, and product compatibility.
+
+4. **Cost-Based Optimization:** Incorporate additional operating and expansion costs to evaluate net profitability.
+
+5. **Demand Uncertainty:** Introduce uncertainty scenarios or more advanced optimization approaches to account for demand fluctuations.
+
+6. **Production Scheduling:** Extend the model to include production sequences, setup times, and scheduling decisions.
+
+### **4. Final Model Scope**
+
+The current project focuses on solving a simplified but realistic product mix optimization problem using Integer Linear Programming.
+
+It demonstrates how mathematical optimization can support manufacturing decisions by determining an optimal production mix, identifying resource bottlenecks, and evaluating alternative resource availability scenarios.
+
+The model is intended as a decision-support prototype rather than a complete industrial production planning system.
