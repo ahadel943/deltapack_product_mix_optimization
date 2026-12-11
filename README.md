@@ -231,3 +231,74 @@ Resource utilization helps identify which constraints are active at the optimal 
 **Raw material is the primary bottleneck in the baseline scenario, while machine capacity is operating close to its limit.**
 
 Therefore, any decision to increase production should consider the availability of both raw materials and machine operating hours rather than evaluating each resource independently.
+
+## **Scenario Comparison**
+### **1. Scenario Analysis Overview**
+To evaluate how changes in resource availability affect the optimal production plan, four additional scenarios were tested.
+
+Each scenario modifies one resource capacity while keeping all other model parameters unchanged. This approach helps isolate the impact of individual resource changes on production decisions and total contribution margin.
+
+The four scenarios are:
+
+| Scenario | Resource Change | Original Capacity | New Capacity |
+| -------- | --------------- | ----------------- | ------------ |
+| Scenario 01 | Raw Material +10% | 12,000 kg | 13,200 kg |
+| Scenario 02 | Machine Hours +10% | 1,800 hours | 1,980 hours |
+| Scenario 03 | Labor Hours +10% | 3,200 hours | 3,520 hours |
+| Scenario 04 | Raw Material -10% | 12,000 kg | 10,800 kg |
+
+### **2. Scenario Results Comparison**
+The following table compares the optimal production quantities and contribution margin across the baseline model and the four scenarios.
+
+| Scenario | Food Containers | Bottle Caps | Storage Boxes | Contribution Margin (EGP) |
+| -------- | --------------- | ----------------- | ------------ | -------------------- |
+| Baseline | 80,000 | 150,000 | 15,200 | 676,800 |
+| Raw Material +10% | 80,000 | 150,000 | 15,600 | 680,400 |
+| Machine Hours +10% | 80,000 | 150,000 | 15,200 | 676,800 |
+| Labor Hours +10% | 80,000 | 150,000 | 15,200 | 676,800 |
+| Raw Material -10% | 80,000 | 150,000 | 10,400 | 633,600 |
+
+### **3. Scenario Analysis Findings**
+**Scenario 01 – Raw Material Increase (+10%)**
+
+Increasing raw material availability from 12,000 kg to 13,200 kg resulted in:
+- An increase of 400 Storage Boxes.
+- An increase in contribution margin of 3,600 EGP.
+- Machine utilization reaching 100%.
+
+Although additional raw material became available, the production increase was limited because machine capacity became the new binding constraint.
+
+**Scenario 02 – Machine Capacity Increase (+10%)**
+
+Increasing machine capacity from 1,800 to 1,980 hours did not change the optimal production quantities or contribution margin.
+
+Raw material remained the binding constraint, meaning that additional machine capacity alone could not improve the production outcome.
+
+**Scenario 03 – Labor Capacity Increase (+10%)**
+
+Increasing labor capacity from 3,200 to 3,520 hours also produced no change in the optimal production plan or contribution margin.
+
+This indicates that additional labor capacity has no immediate production benefit under the tested conditions because raw material remains the primary limiting resource.
+
+**Scenario 04 – Raw Material Reduction (-10%)**
+
+Reducing raw material availability from 12,000 kg to 10,800 kg resulted in:
+- A reduction of 4,800 Storage Boxes.
+- A decrease in contribution margin of 43,200 EGP.
+- Raw material remaining fully utilized.
+
+This scenario demonstrates the sensitivity of the production plan to raw material shortages.
+
+### **4. Scenario Results Summary**
+The scenario analysis highlights several important relationships between resource availability and production performance:
+- Increasing raw material availability improves the production outcome, but the benefit is limited by machine capacity.
+- Increasing machine or labor capacity independently does not improve the baseline solution.
+- Reducing raw material availability has a significant negative impact on contribution margin.
+- The active production bottleneck can change when resource availability changes.
+
+### **5. Supporting Analysis File**
+A consolidated Excel workbook is available in the project's scenarios directory.
+
+The workbook contains a summary of the results from all four scenario solvers, allowing the production plans, resource utilization figures, and contribution margins to be reviewed and compared in one place.
+
+This workbook serves as a supporting reference for the scenario analysis presented in this section.
