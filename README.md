@@ -349,3 +349,62 @@ The model maximizes total contribution margin rather than net profit.
 It does not separately account for additional raw material purchasing costs, labor expansion or overtime costs, machine expansion costs, or other operating and fixed expenses.
 
 Consequently, the optimization results identify the best production mix under the modeled contribution margins and resource constraints, but they do not establish whether a proposed capacity expansion would be financially profitable after considering its associated costs.
+
+## **Business Recommendations**
+Based on the optimization results and business findings, the following recommendations are proposed for DeltaPack Manufacturing.
+### **1. Prioritize Raw Material Availability**
+Management should prioritize maintaining a reliable supply of plastic raw materials, as raw material availability is the primary production bottleneck in the baseline solution.
+
+Recommended actions include:
+- Monitoring raw material inventory levels regularly.
+- Improving procurement planning to reduce the risk of production interruptions.
+- Evaluating supplier reliability and alternative sourcing options.
+- Maintaining an appropriate safety stock based on actual demand and supply conditions.
+
+### **2. Evaluate Machine Capacity Before Expanding Production**
+Machine capacity operates close to its maximum in the baseline solution and becomes fully utilized when additional raw material is available.
+
+Before increasing production capacity, management should evaluate opportunities to improve machine utilization, such as:
+- Reducing machine downtime.
+- Improving preventive maintenance practices.
+- Identifying production inefficiencies.
+- Evaluating whether additional machine capacity is operationally and financially justified.
+
+### **3. Avoid Unnecessary Labor Expansion**
+The scenario analysis shows that increasing labor capacity alone does not improve the optimal production plan.
+
+Management should therefore focus on improving the productivity of the existing workforce rather than expanding labor capacity without evidence of additional production requirements.
+
+### **4. Coordinate Resource Expansion Decisions**
+Production resources should be evaluated together when considering capacity expansion.
+
+For example, increasing raw material availability without addressing machine capacity may provide only limited production benefits.
+
+Management should evaluate the combined impact of resource changes before committing to additional capacity or procurement spending.
+
+### **5. Use Scenario Analysis for Production Planning**
+Management can use the optimization model to evaluate alternative operating conditions before making production planning decisions.
+
+The model can be updated with different resource availability levels to assess:
+- The impact of raw material shortages.
+- The potential benefits of increasing production capacity.
+- Changes in the optimal production mix.
+- The effect of resource limitations on contribution margin.
+
+This can support more informed planning decisions under changing operating conditions.
+
+### **6. Extend the Financial Analysis Before Investment Decisions**
+Before making investment decisions, the model should be extended to account for relevant incremental costs, including:
+- Additional raw material purchasing costs.
+- Labor overtime or workforce expansion costs.
+- Machine expansion and maintenance costs.
+- Other relevant operating expenses.
+
+This would allow management to evaluate the impact of capacity expansion on overall profitability rather than relying on contribution margin alone.
+
+### **7. Recommendation Summary**
+The main recommendation is to prioritize raw material availability while monitoring machine capacity as a potential secondary bottleneck.
+
+Management should avoid expanding labor or machine capacity independently without evaluating the resulting production benefits and associated costs.
+
+The optimization model should be used as a decision-support tool to compare production alternatives and assess the operational impact of changing resource availability.
