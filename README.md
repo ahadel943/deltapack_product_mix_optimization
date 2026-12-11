@@ -117,6 +117,7 @@ Production quantities cannot exceed the maximum market demand for each product.
 $$X_1 \leq 80000$$
 
 **Bottle Caps:**
+
 $$X_2 \leq 150000$$
 
 **Storage Boxes:**
@@ -125,21 +126,29 @@ $$X_3 \leq 25000$$
 
 ### **5.5 Non-Negativity and Integrality Constraints**
 Production quantities must be non-negative whole numbers:
+
 $$X_1, X_2, X_3 \in \mathbb{Z}_{\geq 0}$$
 
 ### **Complete Mathematical Model**
 The complete optimization model can be summarized as follows:
 
 **Objective Function:**
+
 $$\text{Maximize } Z = 4.5X_1 + 1.2X_2 + 9X_3$$
 
 **Subject to:**
 $$0.08X_1 + 0.012X_2 + 0.25X_3 \leq 12000$$
+
 $$0.02X_1 + 0.006X_2 + 0.04X_3 \leq 3200$$
+
 $$0.012X_1 + 0.003X_2 + 0.025X_3 \leq 1800$$
+
 $$X_1 \leq 80000$$
+
 $$X_2 \leq 150000$$
+
 $$X_3 \leq 25000$$
+
 $$X_1, X_2, X_3 \in \mathbb{Z}_{\geq 0}$$
 
 The resulting model contains three decision variables and six operational constraints, in addition to the non-negativity and integrality requirements.
